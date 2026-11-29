@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /text-alerts
+
+Sitemap: https://hevah.ai/sitemap.xml
