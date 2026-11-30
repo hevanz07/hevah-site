@@ -1556,5 +1556,16 @@
 </script>
 <script async src="https://tally.so/widgets/embed.js"></script>
 
+<!-- Visit count (2026-11-29): one request to our own server. No cookie, no IP kept.
+     Skipped when the browser asks not to be tracked. See /privacy. -->
+<script>
+(function () {
+  try {
+    if (location.hostname !== 'hevah.ai') return;
+    if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+    new Image().src = 'https://app.hevah.ai/hevah/hit.gif?p=home';
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
