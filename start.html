@@ -1,0 +1,116 @@
+<!doctype html>
+<!-- ============================================================
+     HEVAH: Getting started. How to take a seat, come back to it,
+     and use her. Written 2026-11-30 after the first paying
+     customer met a dead end at the door (Errol: "Is there
+     instructions on how to use and get Hevah. Disclaimer on the
+     1 time seat"). Every step and every button name here matches
+     cortana-server/hevah/* on that date. Change the app, change
+     this page.
+     Deploys ONLY on Errol's explicit GO (push = publish).
+     ============================================================ -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started | HEVAH</title>
+<meta name="description" content="How to take your HEVAH seat, how to get back in on another device, and how to use her. Two minutes to read.">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23121009'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23e0b35a'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Atkinson+Hyperlegible:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: oklch(0.07 0 0); --surface: oklch(0.115 0.008 68); --ink: oklch(0.94 0.012 68);
+    --muted: oklch(0.71 0.02 68); --gold: oklch(0.74 0.162 68); --line: oklch(0.24 0.015 68);
+    --serif: "Young Serif", Georgia, serif;
+    --sans: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 1.0625rem; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+  .shell { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem; }
+  header a.brand { font-family: var(--serif); color: var(--gold); text-decoration: none; letter-spacing: 0.14em; font-size: 1.1rem; }
+  header nav { margin-top: 0.4rem; font-size: 0.9rem; color: var(--muted); }
+  header nav a { color: var(--muted); }
+  h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.15; margin: 2.2rem 0 0.6rem; }
+  .lede { color: var(--muted); font-size: 1.1rem; }
+  h2 { font-family: var(--serif); font-weight: 400; font-size: 1.35rem; margin: 2.4rem 0 0.7rem; color: var(--gold); }
+  p + p, ul + p, ol + p { margin-top: 0.9rem; }
+  ul, ol { padding-left: 1.3rem; margin-top: 0.6rem; }
+  li + li { margin-top: 0.5rem; }
+  .box { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 10px; padding: 1.1rem 1.2rem; margin-top: 1.4rem; }
+  .box strong { color: var(--gold); }
+  a { color: var(--gold); }
+  .go { display: inline-block; margin-top: 1.4rem; padding: 0.8rem 1.6rem; background: var(--gold); color: oklch(0.07 0 0); text-decoration: none; border-radius: 6px; letter-spacing: 0.08em; font-size: 0.95rem; }
+  footer { border-top: 1px solid var(--line); margin-top: 3.5rem; padding-top: 1.4rem; color: var(--muted); font-size: 0.9rem; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header>
+    <a class="brand" href="/">HEVAH</a>
+    <nav><a href="/start">Getting started</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a></nav>
+  </header>
+
+  <h1>Getting started</h1>
+  <p class="lede">How to take your seat, how to get back in, and how to use her. Two minutes to read.</p>
+
+  <div class="box">
+    <p><strong>The one thing to know first.</strong> Your key works one time. It signs in the phone or computer you are on, in that browser, and nothing else. So take your seat on the one you will use most, and save your return key once you are inside. The return key is your way back in from anywhere.</p>
+  </div>
+
+  <h2>Take your seat</h2>
+  <ol>
+    <li>Open <a href="/">hevah.ai</a> on the phone or computer you will use most, and choose your seat.</li>
+    <li>Pay through Stripe. It takes about a minute.</li>
+    <li>Stripe sends you straight back to your personal key. Tick the box that says you are 18 or older, then tap ENTER once.</li>
+    <li>You are in. Say anything. There is no right way to start.</li>
+  </ol>
+  <p>If you opened the link inside another app, such as your mail app, your seat lives in that app's browser. Save your return key before you close it.</p>
+
+  <h2>Save your way back in</h2>
+  <ul>
+    <li>After her first reply, she offers you a return key. You can also reach it any time from the menu, under "Your way back in: your return key".</li>
+    <li>Save it somewhere only you can open. Tap Copy, or tap "Email it to myself", which opens your own mail app with the key filled in.</li>
+    <li>To sign in on another phone, in another browser, or after you clear your browser, open <a href="https://app.hevah.ai/hevah/return">app.hevah.ai/hevah/return</a> and type the key. Capitals, spaces and dashes do not matter.</li>
+    <li>HEVAH keeps only a fingerprint of your key, never the key itself, so she cannot show it to you again. If you lose it, make a new one from the menu while you are still signed in. The old one stops working at once.</li>
+  </ul>
+
+  <h2>Using her</h2>
+  <ul>
+    <li><strong>She is text.</strong> Write to her the way you would write to someone who knows you. Short or long, any hour.</li>
+    <li><strong>Tell her who you are.</strong> On the first screen, tap "Or let me ask the right things", or open the menu and tap "Teach me who you are". She asks what to call you, how to speak to you (warm, direct, playful, or all business) and one thing she should never do. Four more levels follow, answered in your own words.</li>
+    <li><strong>She remembers.</strong> The menu shows "What I carry about you": every line she keeps, each one dated. You can let any of them go.</li>
+    <li><strong>A daily check-in, if you want one.</strong> In the menu, tap "Check in on me once a day" and pick the hour.</li>
+    <li><strong>There is a daily message limit</strong> so the service stays affordable for everyone. She tells you plainly when you reach it.</li>
+  </ul>
+
+  <h2>Your seat is yours</h2>
+  <ul>
+    <li><strong>Sealed.</strong> Your conversation is sealed to your seat. Nobody else can read it, including us.</li>
+    <li><strong>Take it with you.</strong> Menu, then "Download everything I've shared".</li>
+    <li><strong>Erase it.</strong> Menu, then "Erase everything, permanently".</li>
+    <li><strong>Cancel any time.</strong> Menu, then "Manage my subscription".</li>
+  </ul>
+
+  <h2>If you get locked out</h2>
+  <ul>
+    <li><strong>The page says your key was already used.</strong> That key is spent. If you have your return key, sign in at <a href="https://app.hevah.ai/hevah/return">app.hevah.ai/hevah/return</a>.</li>
+    <li><strong>You are signed out, or on a new device.</strong> Same door: your return key.</li>
+    <li><strong>No return key.</strong> Write to <a href="mailto:hello@hevah.ai">hello@hevah.ai</a> and a human will get you back in. Do not pay a second time to get in.</li>
+  </ul>
+
+  <h2>What she is not</h2>
+  <p>HEVAH is an AI, not a person, and she is for adults 18 and over. She is not a therapist, a doctor, a lawyer or a financial adviser. If you are in crisis, call or text 988 in the US, or your local emergency number.</p>
+
+  <a class="go" href="/">TAKE YOUR SEAT</a>
+
+  <footer>
+    <p>HEVAH is a companion, not a medical or crisis service. If you're in crisis, call or text 988 (US) to reach a human right now.</p>
+    <p style="margin-top:0.6rem"><a href="/">hevah.ai</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a></p>
+  </footer>
+</div>
+</body>
+</html>
