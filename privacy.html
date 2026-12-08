@@ -55,7 +55,7 @@
 
   <h1>Privacy</h1>
   <p class="lede">What HEVAH keeps, who can see it, and how you take it with you or erase it. Written so you can actually read it.</p>
-  <p class="asof">Effective October 12, 2026. Updated December 3, 2026. HEVAH is operated by Kage Solutions LLC, an Arizona company.</p>
+  <p class="asof">Effective October 12, 2026. Updated December 8, 2026. HEVAH is operated by Kage Solutions LLC, an Arizona company.</p>
 
   <div class="box">
     <p><strong>The short version.</strong> Your conversations are sealed to your seat. The person who gave you your key can see that your seat exists and how many messages it has, never a word of what you said. Nothing is sold, nothing is used for ads. You can read everything she carries about you, remove any line, download all of it, or erase all of it, any time, from the menu.</p>
@@ -73,6 +73,7 @@
     <li><strong>Daily check-ins, only if you turn them on</strong>: the hour you picked, your timezone, and the push subscription your phone gives us so her message can reach you. Turn check-ins off and the subscription is deleted.</li>
     <li><strong>A usage count</strong>: how many messages you sent today, for the daily limit.</li>
     <li><strong>Voice use, only if voice is on for your seat</strong>: how many seconds she spoke and how many seconds she listened, as numbers, for your monthly voice minutes. What you say out loud becomes a message in your conversation, the same as if you had typed it. The recording itself is not kept.</li>
+    <li><strong>Meetings and recordings, only on an Operator seat</strong>: when you send her into a meeting or record a conversation for her to file, we keep her summary and the words that were said, in your seat. The most recent 100 are kept. You can open each one, and delete any one, under "Meetings and recordings" in the menu. We also keep how many meetings and how many minutes you used, as numbers. The audio and video themselves are not kept.</li>
     <li><strong>A crisis record</strong>: if a conversation triggers her crisis response, we keep when it happened and how serious it was judged, as levels and timestamps only, never the words.</li>
     <li><strong>An events log</strong> that records that something happened (a key was used, a message was sent, an erase completed). It never contains what was said.</li>
     <li><strong>A session cookie</strong> so you stay signed in, for up to 180 days. Your IP address is checked briefly at the door to limit abuse; it is not stored with your seat.</li>
@@ -85,32 +86,36 @@
     <li>We do not read your conversations. The seal is built into the code: no admin screen returns a word of any user's conversation or memory.</li>
     <li>We do not sell or share your information for marketing, and we do not run ads.</li>
     <li>We do not track you across other websites or apps.</li>
-    <li>We do not keep audio. HEVAH is text first. Voice is being turned on seat by seat. If it is on for yours and you use it, your microphone is on only after you turn it on, and what you say is turned into text and the recording is then discarded. Say "quiet" or tap Quiet and she stops and the microphone turns off.</li>
+    <li>We do not keep audio. HEVAH is text first. Voice is being turned on seat by seat. If it is on for yours and you use it, your microphone is on only after you turn it on, and what you say is turned into text and the recording is then discarded. Say "quiet" or tap Quiet and she stops and the microphone turns off. On an Operator seat, a meeting or a recording you make is turned into text the same way, and the audio is not kept.</li>
     <li>We do not knowingly keep information about anyone under 18. If you believe a minor has a seat, write to us and it will be erased.</li>
   </ul>
 
   <h2>Who touches your data to make her work</h2>
   <p>HEVAH runs on a small number of services. Each sees only what it needs to do its job:</p>
   <ul>
-    <li><strong>Anthropic</strong> generates her replies. For each reply, your recent messages and her memory lines for you are sent to Anthropic's API. If their service is unavailable, <strong>OpenAI</strong>'s API may be used the same way. Under both companies' business API terms, data sent this way is not used to train their models.</li>
+    <li><strong>Anthropic</strong> generates her replies. For each reply, your recent messages and her memory lines for you are sent to Anthropic's API. If their service is unavailable, <strong>OpenAI</strong>'s API may be used the same way. Under both companies' business API terms, data sent this way is not used to train their models. On an Operator seat, the words of a meeting or a recording are sent the same way so she can write its summary.</li>
     <li><strong>Upstash</strong> stores your seat's data, encrypted in transit, under keys that belong only to your seat.</li>
     <li><strong>Replit</strong> hosts the service, in the United States.</li>
     <li><strong>Sentry</strong> receives error reports when something breaks. Those reports carry technical details, never your words.</li>
     <li><strong>Your phone's push service</strong> (Apple, Google or Mozilla, depending on your device) carries her daily check-in to your screen, if you turned check-ins on. The text of that check-in passes through them.</li>
-    <li><strong>Deepgram</strong> turns what you say into text, if you use voice. Each recording is sent to Deepgram's API with its data-retention opt-out set. Deepgram states that such a request is kept only as long as it takes to process.</li>
-    <li><strong>ElevenLabs</strong> turns her reply into speech, if you use voice. The text of that one reply is sent to ElevenLabs' API. We delete each spoken line from our account there within moments of it being spoken. ElevenLabs states that deleted items can remain in its backups for up to 30 days, and that its safety logs may keep data about a request.</li>
+    <li><strong>Deepgram</strong> turns what you say into text, if you use voice, and turns a conversation you record on an Operator seat into text. Each recording is sent to Deepgram's API with its data-retention opt-out set. Deepgram states that such a request is kept only as long as it takes to process.</li>
+    <li><strong>ElevenLabs</strong> turns her reply into speech, if you use voice or when she speaks in a meeting. The text of that one reply is sent to ElevenLabs' API. We delete each spoken line from our account there within moments of it being spoken. ElevenLabs states that deleted items can remain in its backups for up to 30 days, and that its safety logs may keep data about a request.</li>
+    <li><strong>Recall.ai</strong> connects her to a video meeting when an Operator seat sends her into one, and turns what is said into text while the call is live. The call's audio and video pass through Recall.ai to do that. We set every such call to keep no recording and no transcript there. After the call, our server also checks that nothing from it is left at Recall.ai, and deletes anything it finds.</li>
     <li><strong>Stripe</strong> handles payment when billing is on. We never see your card number.</li>
   </ul>
 
   <h2>If a conversation turns serious</h2>
   <p>If what you write suggests you may be in danger, HEVAH gives you the 988 Suicide &amp; Crisis Lifeline in her reply and stays with you. The operator may receive an alert that a crisis response happened on a seat, with no words from your conversation, so that a human knows the system did its job. Nobody is notified on your behalf and nobody is contacted for you; that choice stays yours.</p>
 
+  <h2>Meetings have other people in them</h2>
+  <p>On an Operator seat you can send HEVAH into a video meeting, or record a conversation for her to file. In a meeting she joins under her own name and says out loud that she is there and keeping the record. What other people say becomes part of your record, in your seat and nobody else's. We do not read it. Telling the people you meet with, and following the recording rules where you and they are, is yours to do; our <a href="/terms">Terms</a> say so plainly.</p>
+
   <h2>How long we keep it, and how you end it</h2>
   <ul>
     <li><strong>See it:</strong> Menu, then "What I carry about you".</li>
     <li><strong>Correct it:</strong> tell her, or let a line go from that same screen.</li>
-    <li><strong>Take it with you:</strong> Menu, then "Download everything I've shared". You get your whole conversation and memory as a file.</li>
-    <li><strong>Erase it:</strong> Menu, then "Erase everything, permanently". This deletes your conversation, her memory of you, your settings, your usage count, your voice use numbers, the crisis record and any check-in devices. The app only tells you it is done after it has read the storage back and found nothing left. If that read-back fails, it tells you that instead.</li>
+    <li><strong>Take it with you:</strong> Menu, then "Download everything I've shared". You get your whole conversation and memory as a file, and on an Operator seat your meetings and recordings with it.</li>
+    <li><strong>Erase it:</strong> Menu, then "Erase everything, permanently". This deletes your conversation, her memory of you, your meetings and recordings, your settings, your usage count, your voice use numbers, the crisis record and any check-in devices. The app only tells you it is done after it has read the storage back and found nothing left. If that read-back fails, it tells you that instead.</li>
   </ul>
   <p>We do not keep separate backups of conversations. Our database provider maintains its own short-lived redundancy for reliability, governed by its retention schedule. The events log (which holds no words) is kept for operating the service.</p>
 
