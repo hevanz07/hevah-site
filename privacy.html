@@ -55,7 +55,7 @@
 
   <h1>Privacy</h1>
   <p class="lede">What HEVAH keeps, who can see it, and how you take it with you or erase it. Written so you can actually read it.</p>
-  <p class="asof">Effective October 12, 2026. Updated December 8, 2026. HEVAH is operated by Kage Solutions LLC, an Arizona company.</p>
+  <p class="asof">Effective October 12, 2026. Updated December 11, 2026. HEVAH is operated by Kage Solutions LLC, an Arizona company.</p>
 
   <div class="box">
     <p><strong>The short version.</strong> Your conversations are sealed to your seat. The person who gave you your key can see that your seat exists and how many messages it has, never a word of what you said. Nothing is sold, nothing is used for ads. You can read everything she carries about you, remove any line, download all of it, or erase all of it, any time, from the menu.</p>
@@ -69,9 +69,10 @@
     <li><strong>Your name and pronouns</strong>, as they were set when your key was made, and anything you change them to.</li>
     <li><strong>Your timezone</strong>, as your browser reports it when you write, so her sense of time (what day it is, when you last talked, when your day turns over) matches yours.</li>
     <li><strong>Your conversation</strong>: what you write to her and what she writes back. We keep the most recent 2,000 messages for your seat.</li>
+    <li><strong>Photos and files you attach</strong>: when you attach a photo, a PDF or a text file, it is read once so she can answer you. The file itself is not kept. What stays is her note of what it showed or said, inside your conversation, where you can open it under the message ("What she kept"), download it and erase it with everything else. We also keep the file's name and kind.</li>
     <li><strong>What she carries about you</strong>: short memory lines she distills from your conversations now and then (things that are known for sure, things true right now, things still open), each dated. You can see every one of them in the menu under "What I carry about you" and let any of them go.</li>
     <li><strong>Daily check-ins, only if you turn them on</strong>: the hour you picked, your timezone, and the push subscription your phone gives us so her message can reach you. Turn check-ins off and the subscription is deleted.</li>
-    <li><strong>A usage count</strong>: how many messages you sent today, for the daily limit.</li>
+    <li><strong>A usage count</strong>: how many messages you sent today, and how many photos or files, for the daily limits.</li>
     <li><strong>Voice use, only if voice is on for your seat</strong>: how many seconds she spoke and how many seconds she listened, as numbers, for your monthly voice minutes. What you say out loud becomes a message in your conversation, the same as if you had typed it. The recording itself is not kept.</li>
     <li><strong>Meetings and recordings, only on an Operator seat</strong>: when you send her into a meeting or record a conversation for her to file, we keep her summary and the words that were said, in your seat. The most recent 100 are kept. You can open each one, and delete any one, under "Meetings and recordings" in the menu. We also keep how many meetings and how many minutes you used, as numbers. The audio and video themselves are not kept.</li>
     <li><strong>A crisis record</strong>: if a conversation triggers her crisis response, we keep when it happened and how serious it was judged, as levels and timestamps only, never the words.</li>
@@ -93,7 +94,7 @@
   <h2>Who touches your data to make her work</h2>
   <p>HEVAH runs on a small number of services. Each sees only what it needs to do its job:</p>
   <ul>
-    <li><strong>Anthropic</strong> generates her replies. For each reply, your recent messages and her memory lines for you are sent to Anthropic's API. If their service is unavailable, <strong>OpenAI</strong>'s API may be used the same way. Under both companies' business API terms, data sent this way is not used to train their models. On an Operator seat, the words of a meeting or a recording are sent the same way so she can write its summary.</li>
+    <li><strong>Anthropic</strong> generates her replies. For each reply, your recent messages and her memory lines for you are sent to Anthropic's API. If their service is unavailable, <strong>OpenAI</strong>'s API may be used the same way. Under both companies' business API terms, data sent this way is not used to train their models. On an Operator seat, the words of a meeting or a recording are sent the same way so she can write its summary. A photo or file you attach is sent to Anthropic's API once, to be read. The file itself is never sent to OpenAI.</li>
     <li><strong>Upstash</strong> stores your seat's data, encrypted in transit, under keys that belong only to your seat.</li>
     <li><strong>Replit</strong> hosts the service, in the United States.</li>
     <li><strong>Sentry</strong> receives error reports when something breaks. Those reports carry technical details, never your words.</li>
